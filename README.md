@@ -46,8 +46,4 @@ class Youness:
         "RAG assistants for document question-answering",
         "AI agents for support, risk detection, and quality assurance",
     )
-
-
-if __name__ == "__main__":
-    print(f"{Youness.name} | {Youness.role}")
 ```
