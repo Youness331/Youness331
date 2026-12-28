@@ -7,7 +7,7 @@
 
 Building practical AI tools, automations, and data-driven solutions.
 
-[Portfolio](https://younesselmeki.vercel.app/)
+
 
 </div>
 
@@ -22,22 +22,25 @@ class Youness:
     )
 
     skills = {
-        "AI & Automation": (
-            "LLMs", "RAG", "LangChain", "LangGraph", "MCP", "n8n",
+        AI & Automation: (
+            "LLMs", "RAG", "A2A " , "evals" , "LangChain", "LangGraph", "MCP", "n8n",
         ),
-        "Languages & APIs": (
-            "Python", "SQL", "JavaScript", "TypeScript", "FastAPI", "REST APIs",
+        Programming Languages : (
+            "Python", "SQL", "JavaScript", "TypeScript", "php",
         ),
-        "Machine Learning & Data": (
+        Frameworks : (
+        "Django" , "Nestjs" , "Next.js" , "Reactjs"
+        ) ,
+        Machine Learning & Data : (
             "scikit-learn", "PyTorch", "TensorFlow",
             "Pandas", "NumPy", "XGBoost", "Power BI",
         ),
-        "Computer Vision & NLP": (
+        Computer Vision & NLP : (
             "OpenCV", "YOLO", "Transformers", "Hugging Face",
             "spaCy", "Tesseract OCR",
         ),
-        "Cloud & Tools": (
-            "AWS", "Docker", "Redis", "Git", "ChromaDB", "Kafka", "PySpark",
+         Cloud & Infrastrucutre : (
+            "AWS", "Docker", "K8s" , "Github Actions" , "GitLab"
         ),
     }
 
